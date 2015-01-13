@@ -117,7 +117,7 @@ Here we list the important input parameters for the package. You might also chec
 
 *'''LCURRENT''': Flag to evaluate the expectation value of the current operator.
 **0: (DEFAULT) No such analysis.
-**I (<math> 1<I<N_{tot,orbital} \!</math>): Perform this analysis at the I<sup>th</sup> site.
+**I <math>(1<I<N_{tot,orbital}) \!</math>: Perform this analysis at the I<sup>th</sup> site.
 
 == Output control ==
 
