@@ -143,6 +143,7 @@ Here we list the important input parameters for the package. You might also chec
 **1: Complex spherical Harmonics.
  
 *'''NEV_F''': Number of eigen-vectors to be calculated by Lanczos.
+
 *'''NCV_F''': Number of Lanczos basis vectors.
 
 *'''LBSCODE''': Flag of the Band Structure code to work with.
