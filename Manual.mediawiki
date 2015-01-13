@@ -35,7 +35,7 @@ Here we list the important input parameters for the package. You might also chec
 **11: Using only N. It allows to study SOC, CF and magnetic solutions.
 **12: (DEBUG) Same as 11, but the variational setup generation follow exactly as the case with continuous symmetry.
 **14: Simpler version of LGPRJ=4. Implemented following LGPRJ=11.
-    
+
 *'''LDIAPJ''': Flag for choosing diagonal Phi, used in combination with LGPRJ.
 **0: (DEFAULT) General Phi.
 **1: Diagonal Phi.
