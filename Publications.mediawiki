@@ -1,5 +1,15 @@
-1. Lanatà, Nicola, Yong-Xin Yao, Cai-Zhuang Wang, Kai-Ming Ho, Jörg Schmalian, Kristjan Haule, and Gabriel Kotliar. “γ-α Isostructural Transition in Cerium.” Physical Review Letters 111, no. 19 (November 5, 2013): 196801. doi:10.1103/PhysRevLett.111.196801.
+1. Yao, Y. X., C. Z. Wang, and K. M. Ho. “Including Many-Body Screening into Self-Consistent Calculations: Tight-Binding Model Studies with the Gutzwiller Approximation.” Physical Review B 83, no. 24 (June 30, 2011): 245139. doi:10.1103/PhysRevB.83.245139.
 
-2. Lanatà, Nicola, Hugo U. R. Strand, Yongxin Yao, and Gabriel Kotliar. “Principle of Maximum Entanglement Entropy and Local Physics of Strongly Correlated Materials.” Physical Review Letters 113, no. 3 (July 16, 2014): 036402. doi:10.1103/PhysRevLett.113.036402.
+2. Yao, Y. X., J. Schmalian, C. Z. Wang, K. M. Ho, and G. Kotliar. “Comparative Study of the Electronic and Magnetic Properties of BaFe_{2}As_{2} and BaMn_{2}As_{2} Using the Gutzwiller Approximation.” Physical Review B 84, no. 24 (December 13, 2011): 245112. doi:10.1103/PhysRevB.84.245112.
 
-3. Lanatà, Nicola, Yong-Xin Yao, Cai-Zhuang Wang, Kai-Ming Ho, and Gabriel Kotliar. “Interplay of Spin-Orbit and Entropic Effects in Cerium.” Physical Review B 90, no. 16 (October 21, 2014): 161104. doi:10.1103/PhysRevB.90.161104.
+3. Yao, Y. X, C. Z Wang, and K. M Ho. “The Benchmark of Gutzwiller Density Functional Theory in Hydrogen Systems.” International Journal of Quantum Chemistry 112, no. 1 (January 1, 2012): 240–46. doi:10.1002/qua.23238.
+
+4. Hardy, F., A. E. Böhmer, D. Aoki, P. Burger, T. Wolf, P. Schweiss, R. Heid, et al. “Evidence of Strong Correlations and Coherence-Incoherence Crossover in the Iron Pnictide Superconductor KFe_{2}As_{2}.” '''Physical Review Letters''' 111, no. 2 (July 9, 2013): 027002. doi:10.1103/PhysRevLett.111.027002.
+
+5. Lanatà, Nicola, Yong-Xin Yao*, Cai-Zhuang Wang, Kai-Ming Ho, Jörg Schmalian, Kristjan Haule, and Gabriel Kotliar. “γ-α Isostructural Transition in Cerium.” '''Physical Review Letters''' 111, no. 19 (November 5, 2013): 196801. doi:10.1103/PhysRevLett.111.196801.
+
+6. Yao, Y. X., J. Liu, C. Z. Wang, and K. M. Ho. “Correlation Matrix Renormalization Approximation for Total-Energy Calculations of Correlated Electron Systems.” Physical Review B 89, no. 4 (January 23, 2014): 045131. doi:10.1103/PhysRevB.89.045131.
+
+7. Lanatà, Nicola, Hugo U. R. Strand, Yongxin Yao, and Gabriel Kotliar. “Principle of Maximum Entanglement Entropy and Local Physics of Strongly Correlated Materials.” '''Physical Review Letters''' 113, no. 3 (July 16, 2014): 036402. doi:10.1103/PhysRevLett.113.036402.
+
+8. Lanatà, Nicola*, Yong-Xin Yao*, Cai-Zhuang Wang, Kai-Ming Ho, and Gabriel Kotliar. “Interplay of Spin-Orbit and Entropic Effects in Cerium.” Physical Review B 90, no. 16 (October 21, 2014): 161104. doi:10.1103/PhysRevB.90.161104.
