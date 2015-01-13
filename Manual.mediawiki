@@ -153,3 +153,16 @@ Here we list the important input parameters for the package. You might also chec
 *'''LUNIT''': Flag of unit convention.
 **0: eV (VASP convention)
 **1: Ryd (WIEN2k convention)
+
+= VASP new parameters =
+*'''WBMODE''': Flag for the band wavefunction basis.
+**1: Generate the wave basis in file "WAVECAR".
+**2: Use band wavefunction basis for the calculations (LDA, HF or CMR).
+
+*'''LCMR''': Flag to perform CMR calculations.
+**-1: Replace the top N,,orb,, bands by the local orbitals.
+**0: Normal VASP calculation.
+**1: CMR calculation.
+**2: CMR-LDA calculation (One must set HF calc in INCAR).
+**11: One-step CMR to generate input data for CyGutz.
+**12: One-step CMR-LDA to generate input data for CyGutz.
