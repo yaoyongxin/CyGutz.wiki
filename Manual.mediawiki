@@ -11,27 +11,27 @@ Here we list the important input parameters for the package. You might also chec
 **2: Band structure calculation.
 **4: Generate variational setup files (GLXXX.VSP) and stop.
 **6: (DEFAULT) Generate variational setup files (GLXXX.VSP) if not existing and run self-consistently.
-**-11: Check R values with input Φ.
-**105: (DEBUG) Calculations with fixed Φ.
+**-11: Check R values with input Phi.
+**105: (DEBUG) Calculations with fixed Phi.
 **106: Output files for Principle of Maximal Entanglement Entropy fitting.
 **107: Generate reduced variational setup files.
 
 *'''LDC''': Flag for handling the double counting (DC) term.
-**-1: CMR DC term. The DC potential (V,,DC,,) keeps updated during the Slater-Phi cycle of the Gutzwiller solver. 
-**1: Standard "atomic limit" DC (LDA+U). V,,DC,, keeps updated during the Slater-Phi cycle of the Gutzwiller solver. 
-**2: Standard "atomic limit" DC (LDA+U). The V,,DC,, is fixed by the preset number of local correlated electrons N,,f-fix,,. V,,DC,, will NOT be updated during the electron density cycle. N,,f-fix,, should be provided with the Valence range of the local Hilbert space in GL.INP; in addition, file GL_NELF1.INP will be read if available and the previous value read in GL.INP will be overwritten. Check SampleInput.
-**12: (DEFAULT) Standard "atomic limit" double counting (LDA+U). The V,,DC,, is fixed by the preset number of local correlated electrons N,,f-fix,,. V,,DC,, will be updated according to the calculated N,,f,, during the electron density cycle. N,,f-fix,, should be provided with the Valence range of the local Hilbert space in GL.INP; in addition, file GL_NELF1.INP will be read if available and the previous value read in GL.INP will be overwritten. Check SampleInput.
+**-1: CMR DC term. The DC potential (V<sub>DC</sub>) keeps updated during the Slater-Phi cycle of the Gutzwiller solver. 
+**1: Standard "atomic limit" DC (LDA+U). V<sub>DC</sub> keeps updated during the Slater-Phi cycle of the Gutzwiller solver. 
+**2: Standard "atomic limit" DC (LDA+U). The V<sub>DC</sub> is fixed by the preset number of local correlated electrons N<sub>f-fix</sub>. V<sub>DC</sub> will NOT be updated during the electron density cycle. N<sub>f-fix</sub> should be provided with the Valence range of the local Hilbert space in GL.INP; in addition, file GL_NELF1.INP will be read if available and the previous value read in GL.INP will be overwritten. Check SampleInput.
+**12: (DEFAULT) Standard "atomic limit" double counting (LDA+U). The V<sub>DC</sub> is fixed by the preset number of local correlated electrons N<sub>f-fix</sub>. V<sub>DC</sub> will be updated according to the calculated N<sub>f</sub> during the electron density cycle. N<sub>f-fix</sub> should be provided with the Valence range of the local Hilbert space in GL.INP; in addition, file GL_NELF1.INP will be read if available and the previous value read in GL.INP will be overwritten. Check SampleInput.
 
-*'''LHUB''': Flag for obtaining the local onsite electron-electron interaction U,,a,b;c,d,,.
+*'''LHUB''': Flag for obtaining the local onsite electron-electron interaction U<sub>a,b;c,d</sub>.
 **0: Read in from the file "V2AO.INP".
 **1: (DEFAULT) Slater-Condo type with parameter U and J.
 **2: Kanamori type with parameters U and J (U'=U-2J).
-**3: Slater-Condo type with parameter F,,0,,, F,,1,,, F,,2,,.
+**3: Slater-Condo type with parameter F<sub>0</sub>, F<sub>1</sub>, F<sub>2</sub>.
 
 *'''LGPRJ''': Flag for setting up the Phi. 
-**1: (DEFAULT) Using N and J^2^. Valid for systems considering only spin-orbit coupling (SOC) (No crystal field (CF), no spin-symmetry breaking).
-**3: Using N and S^2^. Valid for systems without considering SOC or CF or spin-symmetry breaking.
-**4: Using N and S,,z,,. Valid for systems without considering SOC. It allows to study CF and magnetic solutions.
+**1: (DEFAULT) Using N and J<sup>2</sup>. Valid for systems considering only spin-orbit coupling (SOC) (No crystal field (CF), no spin-symmetry breaking).
+**3: Using N and S<sup>2</sup>. Valid for systems without considering SOC or CF or spin-symmetry breaking.
+**4: Using N and S<sub>z</sub>. Valid for systems without considering SOC. It allows to study CF and magnetic solutions.
 **11: Using only N. It allows to study SOC, CF and magnetic solutions.
 **12: (DEBUG) Same as 11, but the variational setup generation follow exactly as the case with continuous symmetry.
 **14: Simpler version of LGPRJ=4. Implemented following LGPRJ=11.
@@ -112,12 +112,12 @@ Here we list the important input parameters for the package. You might also chec
 
 *'''LIADBOCC''': Flag to calculate the impurity site double occupancy weight.
 **0: (DEFAULT) No calculation.
-**I (<= N,,tot,orbital,,): Calculate the impurity site double occupancy weight of the I^th^ orbital.
-**I (>  N,,tot,orbital,,): Calculate the impurity site double occupancy weight for all the local orbitals.
+**I (<= N<sub>tot,orbital</sub>): Calculate the impurity site double occupancy weight of the I<sup>th</sup> orbital.
+**I (>  N<sub>tot,orbital</sub>): Calculate the impurity site double occupancy weight for all the local orbitals.
 
 *'''LCURRENT''': Flag to evaluate the expectation value of the current operator.
 **0: (DEFAULT) No such analysis.
-**I (1<I<= N,,tot,orbital,,): Perform this analysis at the I^th^ site.
+**I (<math> 1<I<N_{tot,orbital} \!</math>): Perform this analysis at the I<sup>th</sup> site.
 
 == Output control ==
 
