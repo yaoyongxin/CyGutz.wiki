@@ -37,68 +37,68 @@ Here we list the important input parameters for the package. You might also chec
 **14: Simpler version of LGPRJ=4. Implemented following LGPRJ=11.
     
 *'''LDIAPJ''': Flag for choosing diagonal Phi, used in combination with LGPRJ.
-    *  0: (DEFAULT) General Phi.
-    *  1: Diagonal Phi.
+**0: (DEFAULT) General Phi.
+**1: Diagonal Phi.
 
-  * *LMODEL*: Flag for choosing different models
-    *  0: Impurity model
-    *  1: (DEFAULT) Lattice model
+*'''LMODEL''': Flag for choosing different models
+**0: Impurity model
+**1: (DEFAULT) Lattice model
 
-  * *LSOLVER*: Flag for choosing the method of the Slater-Phi cycle.
-    *  1: (DEFAULT) Newton solver (hybrd1) with {R} and {Lambda} as the variables.
-    *  2: Two-stage Newton solver (hybrd1) with {R} solved after {Lambda} (EXPERIMENTAL).
-    *  3: Simple mixing with {R} and {n} as variables (EXPERIMENTAL).
-    * 30: Newton solver (hybrd1) with {R} and {n} as the variables (EXPERIMENTAL).
-    * 101: Simple mix with {R} and {Lambda} as the variables (EXPERIMENTAL).
-    * 102: Newton solver (hybrd1) with {R} and {Lambda} as the variables (using nc_var to evaluate R) (EXPERIMENTAL).
-    * 103: Newton solver (hybrd1) with {R} and {Lambda} as the variables (error vector from {R} and {Lambda}) (EXPERIMENTAL).
+*'''LSOLVER''': Flag for choosing the method of the Slater-Phi cycle.
+**1: (DEFAULT) Newton solver (hybrd1) with {R} and {Lambda} as the variables.
+**2: Two-stage Newton solver (hybrd1) with {R} solved after {Lambda} (EXPERIMENTAL).
+**3: Simple mixing with {R} and {n} as variables (EXPERIMENTAL).
+**30: Newton solver (hybrd1) with {R} and {n} as the variables (EXPERIMENTAL).
+**101: Simple mix with {R} and {Lambda} as the variables (EXPERIMENTAL).
+**102: Newton solver (hybrd1) with {R} and {Lambda} as the variables (using nc_var to evaluate R) (EXPERIMENTAL).
+**103: Newton solver (hybrd1) with {R} and {Lambda} as the variables (error vector from {R} and {Lambda}) (EXPERIMENTAL).
 
-  * *ISPIN*: Flag for spin-polarization calculations.
-    *  1: Spin-restricted (paramagnetic) calculations.
-    *  2: Spin-unrestricted calculations.
+*'''ISPIN''': Flag for spin-polarization calculations.
+**1: Spin-restricted (paramagnetic) calculations.
+**2: Spin-unrestricted calculations.
 
-  * *LA1SHIFT*: Uniform shift of the initial guess of \Lambda. Default=0.
+*'''LA1SHIFT''': Uniform shift of the initial guess of \Lambda. Default=0.
 
-  * *NMAX_MIX*: Maximal mixing steps of the simple mixing method (LSOLVER=3).
+*'''NMAX_MIX''': Maximal mixing steps of the simple mixing method (LSOLVER=3).
 
-  * *RMIX_A*: Mixing ratio of the simple mixing method (LSOLVER=3).
+*'''RMIX_A''': Mixing ratio of the simple mixing method (LSOLVER=3).
 
-  * *SYM_MODE*: Flag for controlling the symmetrization of the local quantities.
-    *  1: (DEFAULT) No local symmetrization (except by k-points).
-    * 10: Local symmetrization according to VASP convention. The file PAWSYM.INP should be provided by "cp PAWSYM.OUT PAYSYM.INP".
+*'''SYM_MODE''': Flag for controlling the symmetrization of the local quantities.
+**1: (DEFAULT) No local symmetrization (except by k-points).
+**10: Local symmetrization according to VASP convention. The file PAWSYM.INP should be provided by "cp PAWSYM.OUT PAYSYM.INP".
 
-  * *LGREEN*: Flag for choosing Green function method.
-    *  0: Use direct diagonalization instead of Green function.
-    *  1: Use quasi-particle Green function.
-    *  2: Use Coherent part of the Green function.
+*'''LGREEN''': Flag for choosing Green function method.
+**0: Use direct diagonalization instead of Green function.
+**1: Use quasi-particle Green function.
+**2: Use Coherent part of the Green function.
 
-  * *GFWTYP*: Flag for choosing the type of frequency mesh.
-    *  0: (DEFAULT) Complex frequency mesh.
-    *  1: REAL frequency mesh.
+*'''GFWTYP''': Flag for choosing the type of frequency mesh.
+**0: (DEFAULT) Complex frequency mesh.
+**1: REAL frequency mesh.
 
-  * *GFNW, GFWMIN, GFWMAX*: Number (min. and max. values) of real frequency mesh points.
+*'''GFNW, GFWMIN, GFWMAX''': Number (min. and max. values) of real frequency mesh points.
 
-  * *LMODEL*: Flag for lattice model or impurity model.
-    *   0: (DEFAULT) Lattice model
-    * 100: 1-d single band impurity model.
+*'''LMODEL''': Flag for lattice model or impurity model.
+**0: (DEFAULT) Lattice model
+**100: 1-d single band impurity model.
 
-  * *LEL0*: Flag for handling the one-body part of the local many-body Hamiltonian.
-    *   0: (DEFAULT) Calculate from the input bands.
-    *   1: READ FROM file "WHEL0.INP".
+*'''LEL0''': Flag for handling the one-body part of the local many-body Hamiltonian.
+**0: (DEFAULT) Calculate from the input bands.
+**1: READ FROM file "WHEL0.INP".
 
-  * *LENSEMBLE*: Type of ensemble for the calculation.
-    *   0: (DEFAULT) Canonical ensemble.
-    *   1: Grand canonical ensemble.
+*'''LENSEMBLE''': Type of ensemble for the calculation.
+**0: (DEFAULT) Canonical ensemble.
+**1: Grand canonical ensemble.
 
-  * *VBIAS*: Applied bias voltage. (DEFAULT=0.)
+*'''VBIAS''': Applied bias voltage. (DEFAULT=0.)
 
-  * *LBNDU*: Flag of the interface with the DFT/HF Hamiltonian/bands.
-    *   0: (DEFAULT) Pass DFT/HF bands.
-    *   1: Pass DFT/HF Hamiltonian (HK0) and bare Fock term (HK1).
+*'''LBNDU''': Flag of the interface with the DFT/HF Hamiltonian/bands.
+**0: (DEFAULT) Pass DFT/HF bands.
+**1: Pass DFT/HF Hamiltonian (HK0) and bare Fock term (HK1).
 
-  * *BNDISO*: Flag of spin-orbit coupling calculation.
-    *   1: No spin-orbit coupling (Sz is a good quantum number).
-    *   2: With spin-orbit coupling.
+*'''BNDISO''': Flag of spin-orbit coupling calculation.
+**1: No spin-orbit coupling (Sz is a good quantum number).
+**2: With spin-orbit coupling.
 
 == Analysis setup ==
 
