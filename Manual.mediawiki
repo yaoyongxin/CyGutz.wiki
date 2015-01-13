@@ -102,54 +102,53 @@ Here we list the important input parameters for the package. You might also chec
 
 == Analysis setup ==
 
-  * *LPSICOMP*: Flag to generate local orbital character of the quasi-particle wave functions in file "GLBANDS.OUT".
-    *   0: (DEFAULT) No such analysis.
-    *   1: Perform this analysis.
+*'''LPSICOMP''': Flag to generate local orbital character of the quasi-particle wave functions in file "GLBANDS.OUT".
+**0: (DEFAULT) No such analysis.
+**1: Perform this analysis.
 
-  * *LEBANDCOMP*: Flag for band energy component analysis.
-    *   0: (DEFAULT) No such analysis.
-    *   1:  Perform this analysis.
+*'''LEBANDCOMP''': Flag for band energy component analysis.
+**0: (DEFAULT) No such analysis.
+**1:  Perform this analysis.
 
-  * *LIADBOCC*: Flag to calculate the impurity site double occupancy weight.
-    *   0: (DEFAULT) No calculation.
-    *   I (<= N,,tot,orbital,,): Calculate the impurity site double occupancy weight of the I^th^ orbital.
-    *   I (>  N,,tot,orbital,,): Calculate the impurity site double occupancy weight for all the local orbitals.
+*'''LIADBOCC''': Flag to calculate the impurity site double occupancy weight.
+**0: (DEFAULT) No calculation.
+**I (<= N,,tot,orbital,,): Calculate the impurity site double occupancy weight of the I^th^ orbital.
+**I (>  N,,tot,orbital,,): Calculate the impurity site double occupancy weight for all the local orbitals.
 
-  * *LCURRENT*: Flag to evaluate the expectation value of the current operator.
-    *   0: (DEFAULT) No such analysis.
-    *   I (1<I<= N,,tot,orbital,,): Perform this analysis at the I^th^ site.
+*'''LCURRENT''': Flag to evaluate the expectation value of the current operator.
+**0: (DEFAULT) No such analysis.
+**I (1<I<= N,,tot,orbital,,): Perform this analysis at the I^th^ site.
 
 == Output control ==
 
-  * *LPJC*: Flag to output the solution Phi, in terms of {c}.
-    *  0: Only unformatted GLPJC_X.OUT will be written.
-    *  1: Formatted GLPJC01_X.OUT will also be written.
+*'''LPJC''': Flag to output the solution Phi, in terms of {c}.
+**0: Only unformatted GLPJC_X.OUT will be written.
+**1: Formatted GLPJC01_X.OUT will also be written.
 
 == Lower level ==
 
-  * *LMCFLY*: (Logical) Flag to trigger the calculation of the local embedded Hamiltonian on-fly or not. DEFAULT=.FALSE.
+*'''LMCFLY''': (Logical) Flag to trigger the calculation of the local embedded Hamiltonian on-fly or not. DEFAULT=.FALSE.
 
-  * *LEIGV*: Flag for the diagonalization method of the local embedded Hamiltonian.
-    *  1: Exact diagonalization in LAPACK.
-    *  2: Lanczos (zhdrv1) in ARPACK. 
-    *  3: Lanczos (zhdrv2) in ARPACK. 
-    *  0: (DEFAULT) Automatic selection of 1 or 2 according to the Hamiltonian matrix size.
+*'''LEIGV''': Flag for the diagonalization method of the local embedded Hamiltonian.
+**1: Exact diagonalization in LAPACK.
+**2: Lanczos (zhdrv1) in ARPACK. 
+**0: (DEFAULT) Automatic selection of 1 or 2 according to the Hamiltonian matrix size.
 
-  * *LRROT*: Flag to rotate the final solution to local natural basis representation.
-    *  0: No rotation applied to the final solution.
-    *  1: Rotate the final solution to local natural basis representation.
+*'''LRROT''': Flag to rotate the final solution to local natural basis representation.
+**0: No rotation applied to the final solution.
+**1: Rotate the final solution to local natural basis representation.
 
-  * *LV2AO*: Flag for the type of local orbitals (before rotations).
-    *  0: Real spherical Harmonics (for instance, Kanamori parametrization assumes real Harmonics).
-    *  1: Complex spherical Harmonics.
+*'''LV2AO''': Flag for the type of local orbitals (before rotations).
+**0: Real spherical Harmonics (for instance, Kanamori parametrization assumes real Harmonics).
+**1: Complex spherical Harmonics.
  
-  * *NEV_F*: Number of eigen-vectors to be calculated by Lanczos.
-  * *NCV_F*: Number of Lanczos basis vectors.
+*'''NEV_F''': Number of eigen-vectors to be calculated by Lanczos.
+*'''NCV_F''': Number of Lanczos basis vectors.
 
-  * *LBSCODE*: Flag of the Band Structure code to work with.
-    *  0: VASP
-    *  1: Wien2K
+*'''LBSCODE''': Flag of the Band Structure code to work with.
+**0: VASP
+**1: Wien2K
 
-  * *LUNIT*: Flag of unit convention.
-    *  0: eV (VASP convention)
-    *  1: Ryd (WIEN2k convention)
+*'''LUNIT''': Flag of unit convention.
+**0: eV (VASP convention)
+**1: Ryd (WIEN2k convention)
