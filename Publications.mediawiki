@@ -1,6 +1,6 @@
 1. Hardy, F., A. E. Böhmer, D. Aoki, P. Burger, T. Wolf, P. Schweiss, R. Heid, et al. “Evidence of Strong Correlations and Coherence-Incoherence Crossover in the Iron Pnictide Superconductor KFe_{2}As_{2}.” Physical Review Letters 111, no. 2 (July 9, 2013): 027002. doi:10.1103/PhysRevLett.111.027002.
 
-2. Lanatà, Nicola, Yong-Xin Yao, Cai-Zhuang Wang, Kai-Ming Ho, Jörg Schmalian, Kristjan Haule, and Gabriel Kotliar. “Γ-Α Isostructural Transition in Cerium.” Physical Review Letters 111, no. 19 (November 5, 2013): 196801. doi:10.1103/PhysRevLett.111.196801.
+2. Lanatà, Nicola, Yong-Xin Yao, Cai-Zhuang Wang, Kai-Ming Ho, Jörg Schmalian, Kristjan Haule, and Gabriel Kotliar. “γ-α Isostructural Transition in Cerium.” Physical Review Letters 111, no. 19 (November 5, 2013): 196801. doi:10.1103/PhysRevLett.111.196801.
 
 3. Lanatà, Nicola, Hugo U. R. Strand, Yongxin Yao, and Gabriel Kotliar. “Principle of Maximum Entanglement Entropy and Local Physics of Strongly Correlated Materials.” Physical Review Letters 113, no. 3 (July 16, 2014): 036402. doi:10.1103/PhysRevLett.113.036402.
 
