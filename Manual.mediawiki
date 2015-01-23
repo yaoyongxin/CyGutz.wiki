@@ -160,7 +160,7 @@ Here we list the important input parameters for the package. You might also chec
 For a system containing the following list of chemical symbols:
 symbols = [a1,a2,a2,b1,b2,c1,c1],
 where a,b,c are the actual chemical symbols, and when the number is the same the corresponding atoms are
-equivalent, e.g., a2 equivalent to a2 and c1 equivalent to c1. Let us assume also that a and c are correlated, but b is not correlated. The atom block of GL.INP file should be like the following:
+equivalent, e.g., a2 equivalent to a2 and c1 equivalent to c1. In other words, there are 5 distinct atoms with multiplicity (1,2,1,1,2) in the case.struct file. Let us assume also that a and c are correlated, but b is not correlated. The atom block of GL.INP file should be like the following:
 
 <source>
 ATOM TYPE INFO # Comment line
