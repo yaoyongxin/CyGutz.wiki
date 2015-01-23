@@ -175,7 +175,7 @@ NT=2        # Comment line
 7           # Dimension of the local orbital (No spin factor)
 0  14       # Valence range of the local Hilbert space, initial guess of N,,f-fix,,
 ATOM INFO # Comment line
-1 # NIONS
+5 # NIONS
 NI=1 # Comment line
 1 1 1 # ITYPE, NI0 (Inequivalent atom index in structure file), NIMAP (Equivalent atom index; NIMAP<=NI)
 1 0 0 0 0
