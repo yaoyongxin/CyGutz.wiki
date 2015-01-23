@@ -154,6 +154,70 @@ Here we list the important input parameters for the package. You might also chec
 **0: eV (VASP convention)
 **1: Ryd (WIEN2k convention)
 
+= Input Files =
+
+*GL.INP
+For a system containing the following list of chemical symbols:
+symbols = [a1,a2,a2,b1,b2,c1,c1],
+where a,b,c are the actual chemical symbols, and when the number is the same the corresponding atoms are
+equivalent, e.g., a2 equivalent to a2 and c1 equivalent to c1. Let us assume also that a and c are correlated, but b is not correlated. The atom block of GL.INP file should be like the following:
+
+<source>
+ATOM TYPE INFO # Comment line
+2 # NTYPE FOR CORRELATED ATOMS.
+NT=1        # Comment line
+4.0.0 0.8   # U and J
+5           # Dimension of the local orbital (No spin factor)
+0  10       # Valence range of the local Hilbert space, initial guess of N,,f-fix,,
+2 # NTYPE FOR CORRELATED ATOMS.
+NT=2        # Comment line
+5.0.0 1.0   # U and J
+7           # Dimension of the local orbital (No spin factor)
+0  14       # Valence range of the local Hilbert space, initial guess of N,,f-fix,,
+ATOM INFO # Comment line
+1 # NIONS
+NI=1 # Comment line
+1 1 1 # ITYPE, NI0 (Inequivalent atom index in structure file), NIMAP (Equivalent atom index; NIMAP<=NI)
+1 0 0 0 0
+0 1 0 0 0
+0 0 1 0 0
+0 0 0 1 0
+0 0 0 0 1
+NI=2 # Comment line
+1 2 2  # ITYPE, NI0 (Inequivalent atom index in structure file), NIMAP (Equivalent atom index; NIMAP<=NI)
+2 0 0 0 0
+0 2 0 0 0
+0 0 2 0 0
+0 0 0 2 0
+0 0 0 0 2
+NI=3 # Comment line
+1 2 2  # ITYPE, NI0 (Inequivalent atom index in structure file), NIMAP (Equivalent atom index; NIMAP<=NI)
+2 0 0 0 0
+0 2 0 0 0
+0 0 2 0 0
+0 0 0 2 0
+0 0 0 0 2
+NI=4 # Comment line
+1 5 4  # ITYPE, NI0 (Inequivalent atom index in structure file), NIMAP (Equivalent atom index; NIMAP<=NI)
+3 0 0 0 0 0 0
+0 3 0 0 0 0 0
+0 0 3 0 0 0 0
+0 0 0 3 0 0 0
+0 0 0 0 3 0 0
+0 0 0 0 0 3 0
+0 0 0 0 0 0 3
+NI=5 # Comment line
+1 5 4  # ITYPE, NI0 (Inequivalent atom index in structure file), NIMAP (Equivalent atom index; NIMAP<=NI)
+3 0 0 0 0 0 0
+0 3 0 0 0 0 0
+0 0 3 0 0 0 0
+0 0 0 3 0 0 0
+0 0 0 0 3 0 0
+0 0 0 0 0 3 0
+0 0 0 0 0 0 3
+</source>
+
+
 = VASP new parameters =
 *'''WBMODE''': Flag for the band wavefunction basis.
 **2: Use band wavefunction basis for the calculations (LDA, HF or CMR).
