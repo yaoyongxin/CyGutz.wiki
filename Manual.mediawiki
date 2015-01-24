@@ -198,7 +198,7 @@ NI=3 # Comment line
 0 0 0 2 0
 0 0 0 0 2
 NI=4 # Comment line
-1 5 4  # ITYPE, NI0 (Inequivalent atom index in structure file), NIMAP (Equivalent atom index; NIMAP<=NI)
+2 5 4  # ITYPE, NI0 (Inequivalent atom index in structure file), NIMAP (Equivalent atom index; NIMAP<=NI)
 3 0 0 0 0 0 0
 0 3 0 0 0 0 0
 0 0 3 0 0 0 0
@@ -207,7 +207,7 @@ NI=4 # Comment line
 0 0 0 0 0 3 0
 0 0 0 0 0 0 3
 NI=5 # Comment line
-1 5 4  # ITYPE, NI0 (Inequivalent atom index in structure file), NIMAP (Equivalent atom index; NIMAP<=NI)
+2 5 4  # ITYPE, NI0 (Inequivalent atom index in structure file), NIMAP (Equivalent atom index; NIMAP<=NI)
 3 0 0 0 0 0 0
 0 3 0 0 0 0 0
 0 0 3 0 0 0 0
