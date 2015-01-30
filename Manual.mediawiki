@@ -61,7 +61,7 @@ Here we list the important input parameters for the package. You might also chec
 
 *'''NMAX_MIX''': Maximal mixing steps of the simple mixing method (LSOLVER=3).
 
-*'''NMAX_ITER''': Maximal mixing steps of the Newton solver (LSOLVER=1). Default = 300.
+*'''NMAX_ITER''': Maximal steps of the Newton solver (LSOLVER=1). Default = 300.
 
 *'''RMIX_A''': Mixing ratio of the simple mixing method (LSOLVER=3).
 
