@@ -221,6 +221,9 @@ NI=5 # Comment line
 
 = Output Files =
 
+*GUTZ.LOG
+Main log file of CyGutz.
+
 *WH_RLNEF.OUT
 
 The solution of CyGutz in full matrix format. It can be used to restart the calculation by " mv WH_RLNEF.OUT WH_RLNEF.INP"
