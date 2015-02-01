@@ -222,6 +222,7 @@ NI=5 # Comment line
 = Output Files =
 
 *GUTZ.LOG
+
 Main log file of CyGutz.
 
 *WH_RLNEF.OUT
