@@ -14,4 +14,4 @@
 
 8. Lanatà, Nicola*, Yong-Xin Yao*, Cai-Zhuang Wang, Kai-Ming Ho, and Gabriel Kotliar. “Interplay of Spin-Orbit and Entropic Effects in Cerium.” Physical Review B 90, no. 16 (October 21, 2014): 161104. doi:10.1103/PhysRevB.90.161104.
 
-9. Lanatà, Nicola, Yongxin Yao, Cai-Zhuang Wang, Kai-Ming Ho, and Gabriel Kotliar. “Phase Diagram and Electronic Structure of Praseodymium and Plutonium.” '''Physical Review X''' 5, no. 1 (January 29, 2015): 011008. doi:10.1103/PhysRevX.5.011008.
+9. Lanatà, Nicola*, Yongxin Yao*, Cai-Zhuang Wang, Kai-Ming Ho, and Gabriel Kotliar. “Phase Diagram and Electronic Structure of Praseodymium and Plutonium.” '''Physical Review X''' 5, no. 1 (January 29, 2015): 011008. doi:10.1103/PhysRevX.5.011008.
