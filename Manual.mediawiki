@@ -65,6 +65,8 @@ Here we list the important input parameters for the package. You might also chec
 
 *'''RMIX_A''': Mixing ratio of the simple mixing method (LSOLVER=3).
 
+*'''DCMIX_A''': Mixing ratio of the N<sub>f-fix</sub>. Default = 0.1.
+
 *'''SYM_MODE''': Flag for controlling the symmetrization of the local quantities.
 **1: (DEFAULT) No local symmetrization (except by k-points).
 **10: Local symmetrization according to VASP convention. The file PAWSYM.INP should be provided by "cp PAWSYM.OUT PAYSYM.INP".
