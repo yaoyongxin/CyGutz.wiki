@@ -67,6 +67,8 @@ Here we list the important input parameters for the package. You might also chec
 
 *'''DCMIX_A''': Mixing ratio of the N<sub>f-fix</sub>. Default = 0.1.
 
+*'''RTOL''': Convergence criterion of the Newton solver. Default = 1.E-8.
+
 *'''SYM_MODE''': Flag for controlling the symmetrization of the local quantities.
 **1: (DEFAULT) No local symmetrization (except by k-points).
 **10: Local symmetrization according to VASP convention. The file PAWSYM.INP should be provided by "cp PAWSYM.OUT PAYSYM.INP".
