@@ -137,7 +137,10 @@ Here we list the important input parameters for the package. You might also chec
 
 == Lower level ==
 
-*'''LMCFLY''': (Logical) Flag to trigger the calculation of the local embedded Hamiltonian on-fly or not. DEFAULT=.FALSE.
+*'''LMCFLY''': Flag to trigger the calculation of the local embedded Hamiltonian on-fly or not. 
+**0: (Default) Automatically determined based on the Hamiltonian size.
+**1: Evaluate on fly.
+**-1: Pre-evaluated and stored in memory.
 
 *'''LEIGV''': Flag for the diagonalization method of the local embedded Hamiltonian.
 **1: Exact diagonalization in LAPACK.
