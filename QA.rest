@@ -1,0 +1,15 @@
+Q & A
+=====
+
+* What are the main factors which controls the computational time for DFT+G calculations?
+
+    The DFT part scales cubically with the unit cell size,
+    and linearly with the number of k-points. 
+    For the Gutzwiller component, 
+    the time spent on solving the embedding Hamiltonians scales linearly with the number of inequivalent correlated sites,
+    and exponentially with the size the local Hilbert space of the correlated site,
+    more precisely, the correlated atomic shell, such as d and f.
+    The Newton method to solve the Gutzwiller nonlinear equations scales quadratically 
+    with the dimension of the solution vector, 
+    which is proportional to degree of symmetry breaking and number of inequivalent correlated sites.
+    The file  *GUTZ.LOG* records the timing information. 
